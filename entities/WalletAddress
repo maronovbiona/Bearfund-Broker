@@ -1,0 +1,39 @@
+{
+  "name": "WalletAddress",
+  "type": "object",
+  "properties": {
+    "cryptocurrency": {
+      "type": "string",
+      "enum": [
+        "bitcoin",
+        "ethereum",
+        "usdt_trc20",
+        "usdt_erc20",
+        "bnb",
+        "solana",
+        "xrp",
+        "dogecoin",
+        "litecoin",
+        "tron",
+        "polygon"
+      ],
+      "description": "Cryptocurrency type"
+    },
+    "address": {
+      "type": "string",
+      "description": "Wallet address"
+    },
+    "network": {
+      "type": "string",
+      "description": "Network name"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "cryptocurrency",
+    "address"
+  ]
+}

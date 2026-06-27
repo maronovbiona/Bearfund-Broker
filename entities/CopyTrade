@@ -1,0 +1,90 @@
+{
+  "name": "CopyTrade",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User who initiated the copy trade"
+    },
+    "trader_id": {
+      "type": "string",
+      "description": "Trader being copied"
+    },
+    "trader_name": {
+      "type": "string",
+      "description": "Trader name for display"
+    },
+    "investment_amount": {
+      "type": "number",
+      "description": "Amount invested"
+    },
+    "leverage": {
+      "type": "string",
+      "enum": [
+        "1:50",
+        "1:100",
+        "1:200",
+        "1:300",
+        "1:500",
+        "1:1000"
+      ],
+      "description": "Leverage level"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "active",
+        "closed"
+      ],
+      "default": "pending"
+    },
+    "current_profit": {
+      "type": "number",
+      "default": 0,
+      "description": "Current profit/loss"
+    },
+    "profit_percentage": {
+      "type": "number",
+      "default": 0,
+      "description": "Profit percentage"
+    },
+    "is_profitable": {
+      "type": "boolean",
+      "description": "Whether trade is currently profitable"
+    },
+    "open_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When trade was opened"
+    },
+    "close_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When trade was closed"
+    },
+    "asset": {
+      "type": "string",
+      "description": "Asset being traded"
+    },
+    "entry_price": {
+      "type": "number"
+    },
+    "current_price": {
+      "type": "number"
+    },
+    "trade_type": {
+      "type": "string",
+      "enum": [
+        "buy",
+        "sell"
+      ]
+    }
+  },
+  "required": [
+    "user_id",
+    "trader_id",
+    "investment_amount",
+    "leverage"
+  ]
+}

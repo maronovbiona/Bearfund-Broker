@@ -1,0 +1,59 @@
+{
+  "name": "Withdrawal",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID of the user requesting withdrawal"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "User email for reference"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Amount to withdraw in USD"
+    },
+    "cryptocurrency": {
+      "type": "string",
+      "enum": [
+        "bitcoin",
+        "ethereum",
+        "usdt_trc20",
+        "usdt_erc20",
+        "bnb",
+        "solana",
+        "xrp",
+        "dogecoin",
+        "litecoin",
+        "tron",
+        "polygon"
+      ],
+      "description": "Cryptocurrency for withdrawal"
+    },
+    "wallet_address": {
+      "type": "string",
+      "description": "User's wallet address for withdrawal"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "processing"
+      ],
+      "default": "pending"
+    },
+    "admin_note": {
+      "type": "string",
+      "description": "Admin note"
+    }
+  },
+  "required": [
+    "user_id",
+    "amount",
+    "cryptocurrency",
+    "wallet_address"
+  ]
+}

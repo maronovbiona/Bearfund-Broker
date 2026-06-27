@@ -1,0 +1,88 @@
+{
+  "name": "Trader",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Trader's full name"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Profile photo URL"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Short biography"
+    },
+    "trading_style": {
+      "type": "string",
+      "enum": [
+        "scalper",
+        "day_trader",
+        "swing_trader",
+        "position_trader",
+        "algorithmic"
+      ],
+      "description": "Primary trading style"
+    },
+    "win_rate": {
+      "type": "number",
+      "description": "Win rate percentage"
+    },
+    "monthly_return": {
+      "type": "number",
+      "description": "Average monthly return percentage"
+    },
+    "max_drawdown": {
+      "type": "number",
+      "description": "Maximum drawdown percentage"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "description": "Risk level"
+    },
+    "years_experience": {
+      "type": "number",
+      "description": "Years of trading experience"
+    },
+    "total_copiers": {
+      "type": "number",
+      "description": "Number of people copying this trader"
+    },
+    "total_profit": {
+      "type": "number",
+      "description": "Total profit generated"
+    },
+    "assets_traded": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of asset classes traded"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether trader is featured"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "name",
+    "win_rate",
+    "monthly_return",
+    "risk_level"
+  ]
+}

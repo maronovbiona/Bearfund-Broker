@@ -1,0 +1,10 @@
+node_modules/
+src/node_modules/
+src/dist/
+src/dist-ssr/
+src/.vite/
+*.log
+.env
+.env.*
+*.local
+.DS_Store
